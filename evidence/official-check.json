@@ -1,0 +1,42 @@
+{
+  "checkFormatVersion": "2.0.0",
+  "status": "static-pass",
+  "target": {
+    "skillName": "consent-recall-map"
+  },
+  "catalog": {
+    "checkedVersion": "2.2.0"
+  },
+  "files": [
+    {
+      "path": "references/capabilities.md",
+      "sha256": "6bbce51e3492b49dc8fe07edf07b46375e022e5a24feb259d0ad73384d2d52f9"
+    },
+    {
+      "path": "references/disclosure.md",
+      "sha256": "270bff7bdff6b663e59ed13af43a991608e33d277fbc8657be9c82b7ed985dfb"
+    },
+    {
+      "path": "references/keep-at-export.md",
+      "sha256": "ffa4e7f1874a8094b10a791f22cd633337c1f71a01bbe38ebf04f41af79bca74"
+    },
+    {
+      "path": "references/report-and-recovery.md",
+      "sha256": "de481695d7b136d4f7f02f03ad52d0458fc3ae8e0ba7a73e5f9db90283fc2b99"
+    },
+    {
+      "path": "references/trace-rules.md",
+      "sha256": "ed3da795fcec95ba1021a68f95c2b7b16ef98d8154d67f833e07f2c615fbe6e3"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "300e156ce3994093d79b50ebc5f2a813633f681f7674a80e06cc13aa453074b3"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "info": 0
+  },
+  "diagnostics": []
+}

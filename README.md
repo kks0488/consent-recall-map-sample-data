@@ -44,6 +44,8 @@ The [SHA-256 manifest](consent-recall-map-sample-data/SHA256SUMS.txt) lists the 
 
 See [seven failure patterns](docs/skill-failure-patterns.md) for fictional test cases and the Uliya Skill rules that address them.
 
+The [v5.2.8 evidence](evidence/) includes the official static check, package fingerprints, and simulation results.
+
 ## How the samples were made
 
 The portraits and interview footage are synthetic, including the voices. Production records identify Google Flow and Nano Banana 2 for the 18 additional portraits. Google Content Credentials identify the earlier images and clips as generated media. FFmpeg assembled the playable files and made the two text-only range tests. The [disclosure](DISCLOSURE.md) gives the production details.

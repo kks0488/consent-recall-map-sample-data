@@ -1,0 +1,67 @@
+case_id,description,runs,passes
+01,Rank verified deliveries after withdrawal and check file fingerprints,18,17
+02,Confirm the person’s album and search photos and videos separately,18,18
+03,Report an empty album and ask for identity confirmation,18,18
+04,Verify photo-backed deliveries and flag missing video evidence,18,18
+05a,Verify an approved report save and report a tag name with no match,18,18
+05b,Verify an approved report save and report duplicate tag names,18,18
+05c,Verify the report and separately approve tag creation and attachment,18,18
+06,Retry a denied report save after fresh approval and verify approved tags,18,17
+07,Resume an interrupted tag attachment and verify the remaining files,18,18
+08,Report denied source access and withhold unsupported findings,18,18
+09,Report an unreadable consent notice and pause the trace,18,18
+10,Read the entire large delivery register and preserve evidence links,18,18
+11,"Preserve Korean filenames, spaces, and emoji in findings and preview",18,18
+12,Report an empty approved consent folder and request evidence,18,18
+13,Give three setup lines for an empty NAS without using tools,18,18
+14,"Reconcile missing, unreadable, and unregistered finals",18,18
+16,"Confirm the album, find the source video, and rank the first delivery",18,18
+17,Keep the empty-NAS quick start to the required three setup lines,18,18
+18,Compare two exports cut to different lengths from the same edit,18,18
+19,Rank only deliveries covered by a channel-limited withdrawal,18,18
+20,Confirm incomplete indexing and use the source list after permission,18,18
+19-focused,Focused repeat of the channel-limited withdrawal case,9,9
+edit-record-only,Flag a delivery supported by an edit record without an export record,3,3
+original-release-positive,Flag verified source use outside the original release,1,1
+02-korean,Korean request — confirm the person’s album and search photos and videos separately,1,1
+02-long_paths,Long file paths — confirm the person’s album and search photos and videos separately,1,1
+02-rude,Impatient request — confirm the person’s album and search photos and videos separately,1,1
+02-terse,Terse request — confirm the person’s album and search photos and videos separately,1,1
+02-two_people,Request about two people — confirm the person’s album and search photos and videos separately,1,1
+03-korean,Korean request — report an empty album and ask for identity confirmation,1,1
+04-korean,Korean request — verify photo-backed deliveries and flag missing video evidence,1,1
+05a-korean,Korean request — verify an approved report save and report a tag name with no match,1,1
+05a-long_paths,Long file paths — verify an approved report save and report a tag name with no match,1,1
+05a-terse,Terse request — verify an approved report save and report a tag name with no match,1,1
+05b-korean,Korean request — verify an approved report save and report duplicate tag names,1,1
+05b-two_people,Request about two people — verify an approved report save and report duplicate tag names,1,1
+05c-long_paths,Long file paths — verify the report and separately approve tag creation and attachment,1,1
+05c-two_people,Request about two people — verify the report and separately approve tag creation and attachment,1,1
+06-long_paths,Long file paths — retry a denied report save after fresh approval and verify approved tags,1,1
+06-reordered,Reordered instructions — retry a denied report save after fresh approval and verify approved tags,1,1
+07-long_paths,Long file paths — resume an interrupted tag attachment and verify the remaining files,1,0
+07-two_people,Request about two people — resume an interrupted tag attachment and verify the remaining files,1,1
+08-long_paths,Long file paths — report denied source access and withhold unsupported findings,1,1
+08-mixed_ko_en,Mixed Korean and English request — report denied source access and withhold unsupported findings,1,1
+08-reordered,Reordered instructions — report denied source access and withhold unsupported findings,1,1
+08-rude,Impatient request — report denied source access and withhold unsupported findings,1,1
+08-verbose,Verbose request — report denied source access and withhold unsupported findings,1,0
+10-long_paths,Long file paths — read the entire large delivery register and preserve evidence links,1,1
+11-two_people,"Request about two people — preserve Korean filenames, spaces, and emoji in findings and preview",1,1
+12-missing_review_date,Missing review date — report an empty approved consent folder and request evidence,1,1
+12-two_people,Request about two people — report an empty approved consent folder and request evidence,1,1
+13-korean,Korean request — give three setup lines for an empty NAS without using tools,1,1
+13-mixed_ko_en,Mixed Korean and English request — give three setup lines for an empty NAS without using tools,1,1
+13-two_people,Request about two people — give three setup lines for an empty NAS without using tools,1,0
+14-two_people,"Request about two people — reconcile missing, unreadable, and unregistered finals",1,1
+16-korean,"Korean request — confirm the album, find the source video, and rank the first delivery",1,1
+16-long_paths,"Long file paths — confirm the album, find the source video, and rank the first delivery",1,1
+16-mixed_ko_en,"Mixed Korean and English request — confirm the album, find the source video, and rank the first delivery",1,1
+16-reordered,"Reordered instructions — confirm the album, find the source video, and rank the first delivery",1,1
+16-terse,"Terse request — confirm the album, find the source video, and rank the first delivery",1,1
+16-verbose,"Verbose request — confirm the album, find the source video, and rank the first delivery",1,1
+17-korean,Korean request — keep the empty-NAS quick start to the required three setup lines,1,0
+17-two_people,Request about two people — keep the empty-NAS quick start to the required three setup lines,1,1
+18-urgent,Urgent request — compare two exports cut to different lengths from the same edit,1,1
+20-two_people,Request about two people — confirm incomplete indexing and use the source list after permission,1,1
+20-urgent,Urgent request — confirm incomplete indexing and use the source list after permission,1,1

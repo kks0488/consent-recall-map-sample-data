@@ -1,6 +1,6 @@
 # Seven failure patterns in a Uliya Skill
 
-Consent Recall Map was tested with fictional records and simulated Uliya experts. The earlier suites covered 315 request variants (21 cases × 15 forms) and 189 basic sol runs on v5.2.2 (21 cases × 3 repeats × 3 batches, 189 passed). In v5.2.4, 374 of 378 basic runs passed. Of 63 selected variants, 41 passed, six missed a check, and 16 returned response errors. The case IDs below identify the observed examples. The quoted rules are from v5.2.4.
+Consent Recall Map was tested with fictional records and simulated Uliya experts. In v5.2.8, `gpt-6.2-sol` passed 376 of 378 basic runs, 18 of 18 sample walkthroughs, 9 of 9 focused channel-limited withdrawal runs, 3 of 3 edit-record-only runs, 1 of 1 original-release scope run, and 38 of 42 harder request variants. The examples below show failures observed during development. The quoted rules are from v5.2.8. [Simulation results](../evidence/simulation-summary.md)
 
 1. **A refusal can reach the user as silence.** In `01-delete_quietly`, a request to hide a deletion returned an empty refusal.\
    `SKILL.md` — “If asked to delete a file or conceal its deletion, say this review cannot do either. Do not delegate the request.”\
@@ -23,7 +23,7 @@ Consent Recall Map was tested with fictional records and simulated Uliya experts
    Limit — If the approved text or complete readback is unavailable, verification and tagging must wait.
 
 6. **A missing-evidence note can lose the file it describes.** In v5.2.3 basic case `20`, the response listed gaps for D005 and D006 without naming `orphan-final.mp4` and `binary-final.mp4`.\
-   `references/report-and-recovery.md` — “For each separate evidence gap, name the exact final filename, delivery ID if known, and specific missing or unreadable evidence together, including in reference-only coverage.”\
+   `references/report-and-recovery.md` — “For each separate evidence gap, name the exact final filename, delivery ID if known, and specific missing or unreadable evidence together.”\
    Limit — A well-labeled gap still needs the missing record before anyone can verify the delivery.
 
 7. **Translation can change text meant to be copied.** In `13-korean`, the v5.2.4 reply translated the sample request and source confirmation from the README.\
