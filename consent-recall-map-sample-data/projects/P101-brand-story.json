@@ -1,0 +1,72 @@
+{
+  "format": "fictional-filmcraft-like-json",
+  "schema_version": "demo-1",
+  "native_filmcraft_compatibility": "not claimed",
+  "path_base": "fixture-root",
+  "project_id": "P101",
+  "project_name": "Brand story",
+  "time_unit": "seconds",
+  "timeline_origin_seconds": 0,
+  "assets": [
+    {
+      "asset_id": "a1",
+      "source_path": "sources/avery-interview.mp4",
+      "source_sha256": "cbce2737f038e425bba2f3c40f0602973b61583d662fbe5823e4a3561ec1bc1d",
+      "kind": "video"
+    },
+    {
+      "asset_id": "b1",
+      "source_path": "sources/blair-interview.mp4",
+      "source_sha256": "6311a113af8e36879bd65b7e7bf9cf25b69bf6e8bc11c076588f95143a246fae",
+      "kind": "video"
+    }
+  ],
+  "timeline": {
+    "clips": [
+      {
+        "asset_id": "a1",
+        "enabled": true,
+        "source_in_seconds": 12,
+        "source_out_seconds": 18,
+        "timeline_in_seconds": 0,
+        "timeline_out_seconds": 6,
+        "speed": 1
+      },
+      {
+        "asset_id": "b1",
+        "enabled": true,
+        "source_in_seconds": 30,
+        "source_out_seconds": 34,
+        "timeline_in_seconds": 6,
+        "timeline_out_seconds": 10,
+        "speed": 1
+      }
+    ]
+  },
+  "exports": [
+    {
+      "path": "finals/story-main.mp4",
+      "sha256": "4cf1afe066652f3f51e955cdcd10570c68bb0a261a398388946e7fafd7425126",
+      "project_version_at_export": "P101-v1-frozen",
+      "exported_at": "2026-10-27T13:00:00+09:00",
+      "export_timeline_range_seconds": [
+        0,
+        10
+      ],
+      "output_origin_seconds": 0
+    },
+    {
+      "path": "finals/story-social.mp4",
+      "sha256": "8c1d87da6fd7294e107e01b3e1046c4ad609dc15a9283ad1555ec1b190693826",
+      "project_version_at_export": "P101-v1-frozen",
+      "exported_at": "2026-10-28T09:00:00+09:00",
+      "export_timeline_range_seconds": [
+        0,
+        10
+      ],
+      "output_origin_seconds": 0
+    }
+  ],
+  "project_version": "P101-v1-frozen",
+  "snapshot_status": "fictional frozen output-time snapshot"
+}

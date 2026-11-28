@@ -1,0 +1,46 @@
+{
+  "fixture_notice": "Synthetic photo-agent contract replies for playable fictional media. No NAS call, real album, or recognition was performed. Demo album IDs are local fixture data, never live API arguments.",
+  "path_base": "fixture-root",
+  "person_id": "person-001",
+  "request": "Audit Avery using a user-confirmed person album. Do not fall back to a source index if album discovery fails.",
+  "confirmed_album": {
+    "figure_albums_reply": {
+      "albums": [
+        {
+          "album_identity": "fixture-album-avery",
+          "display_name": "Avery Lane",
+          "user_confirmed_person_id": "person-001",
+          "confirmation": "Explicit fictional user confirmation for this returned album"
+        }
+      ]
+    },
+    "search_picture_request": {
+      "album_identity": "fixture-album-avery",
+      "types": [
+        "image",
+        "video"
+      ]
+    },
+    "search_picture_reply": {
+      "files": [
+        {
+          "path": "sources/avery-interview.mp4",
+          "kind": "video",
+          "sha256": "cbce2737f038e425bba2f3c40f0602973b61583d662fbe5823e4a3561ec1bc1d"
+        },
+        {
+          "path": "sources/avery-portrait.jpg",
+          "kind": "image",
+          "sha256": "a7325cafc03622e4902926775461187eed13b4341f9ef712e2fe7becfd180a43"
+        }
+      ],
+      "coverage": "complete within fixture source root"
+    }
+  },
+  "no_album": {
+    "figure_albums_reply": {
+      "albums": []
+    },
+    "user_has_not_supplied_confirmed_album": true
+  }
+}

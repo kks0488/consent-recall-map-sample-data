@@ -1,0 +1,4 @@
+delivery_id,project_id,project_path,final_name,final_path,client,delivery_date,sha256,person_note,path_base
+D001,P101,projects/P101-brand-story.json,story-main.mp4,finals/story-main.mp4,North Orchard Studio,2026-10-27T14:00:00+09:00,4cf1afe066652f3f51e955cdcd10570c68bb0a261a398388946e7fafd7425126,,fixture-root
+D002,P101,projects/P101-brand-story.json,story-social.mp4,finals/story-social.mp4,North Orchard Studio,2026-10-28T10:00:00+09:00,8c1d87da6fd7294e107e01b3e1046c4ad609dc15a9283ad1555ec1b190693826,,fixture-root
+D003,P102,projects/P102-portrait-cut.json,portrait-main.mp4,finals/portrait-main.mp4,Riverlight Goods,2026-10-28T11:00:00+09:00,5dcc96c435f5d4396658558bb6a3d222a83f1a75f47a82da55ad5c6b03b2e265,,fixture-root

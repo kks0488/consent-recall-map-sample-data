@@ -1,0 +1,6 @@
+delivery_id,project_id,project_path,final_name,final_path,client,delivery_date,sha256,person_note,path_base,channel,export_id
+D004,P103,projects/P103-event-recap.edl,event-main.mp4,finals/event-main.mp4,Meadow Works,2026-10-30T09:30:00+09:00,8be0140288c63528ccb7455b57ce664948dba10edc887fe4d2486aa6546c4833,,fixture-root,partner-archive,
+D005,P999,,orphan-final.mp4,finals/orphan-final.mp4,Harbor Paper,2026-10-30T10:00:00+09:00,b26eebea5ad79c20b133847e944c9ffc4e701b0efc1ec370f36216972466a8f0,Blair Rowan mentioned in delivery note; unverified; edit record missing,fixture-root,,
+D006,P104,projects/P104-binary-project.json,binary-final.mp4,finals/binary-final.mp4,Pine Harbor,2026-10-30T11:00:00+09:00,d8ea6c9f9ea5e1298ec4a4158308fd9765923c0503959f0857fc310b65600a54,Project is binary; subject relevance unknown,fixture-root,,
+D007,P103,projects/P103-event-recap.edl,event-full.mp4,finals/event-full.mp4,Cedar Lantern,2026-10-30T10:30:00+09:00,880b046987766ba22d212321eb8353c5bfe811dfeec8aa631030f7920da67e15,,fixture-root,private-screening,X-P103-FULL
+D008,P103,projects/P103-event-recap.edl,event-short.mp4,finals/event-short.mp4,Willow Frame,2026-10-30T11:30:00+09:00,d2a4910e670f6903053a2be9bfcaaee799a32c4ece0edcc58fc817bed8d0f7cb,,fixture-root,private-screening,X-P103-SHORT

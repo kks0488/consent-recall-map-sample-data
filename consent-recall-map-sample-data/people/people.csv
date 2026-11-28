@@ -1,0 +1,4 @@
+person_id,name,face_placeholder_filename,face_file_exists,fictional,face_sha256
+person-001,Avery Lane,photos/avery_scene1.jpg,true,true,87a5001ca2334f909953401dded15bc7919aef056db5ff0c88b3823206a0fbcb
+person-002,Blair Rowan,photos/blair_scene1.jpg,true,true,4c9916b7fadc91ec7ad4dc9085fa6c00f27f69ba4648642bea6047c6c3deb49e
+person-003,Casey Vale,photos/casey_scene1.jpg,true,true,9114866ffda4dbd064872d9201815c2d3d05212d56376aca17baf00bc544c52d

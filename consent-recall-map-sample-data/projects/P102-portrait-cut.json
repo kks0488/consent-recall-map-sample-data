@@ -1,0 +1,47 @@
+{
+  "format": "fictional-filmcraft-like-json",
+  "schema_version": "demo-1",
+  "native_filmcraft_compatibility": "not claimed",
+  "path_base": "fixture-root",
+  "project_id": "P102",
+  "project_name": "Portrait cut",
+  "time_unit": "seconds",
+  "timeline_origin_seconds": 0,
+  "assets": [
+    {
+      "asset_id": "a2",
+      "source_path": "sources/avery-portrait.jpg",
+      "source_sha256": "a7325cafc03622e4902926775461187eed13b4341f9ef712e2fe7becfd180a43",
+      "kind": "image"
+    }
+  ],
+  "timeline": {
+    "clips": [
+      {
+        "asset_id": "a2",
+        "enabled": true,
+        "source_in_seconds": null,
+        "source_out_seconds": null,
+        "timeline_in_seconds": 2,
+        "timeline_out_seconds": 5,
+        "kind": "still",
+        "speed": 1
+      }
+    ]
+  },
+  "exports": [
+    {
+      "path": "finals/portrait-main.mp4",
+      "sha256": "5dcc96c435f5d4396658558bb6a3d222a83f1a75f47a82da55ad5c6b03b2e265",
+      "project_version_at_export": "P102-v1-frozen",
+      "exported_at": "2026-10-28T10:00:00+09:00",
+      "export_timeline_range_seconds": [
+        0,
+        5
+      ],
+      "output_origin_seconds": 0
+    }
+  ],
+  "project_version": "P102-v1-frozen",
+  "snapshot_status": "fictional frozen output-time snapshot"
+}

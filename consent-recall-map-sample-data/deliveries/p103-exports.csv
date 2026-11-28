@@ -1,0 +1,3 @@
+export_id,project_id,project_path,project_sha256,project_version_at_export,sequence,exported_at,export_start,export_end,time_unit,output_origin_seconds,path,sha256,path_base
+X-P103-FULL,P103,projects/P103-event-recap.edl,cf4f2877e23bc85c0cd25a8dbc4916b53eb773b0e8b5760fab2febe10a349548,P103-v1-frozen,FICTIONAL EVENT RECAP,2026-10-30T09:00:00+09:00,0,15,seconds,0,finals/event-full.mp4,880b046987766ba22d212321eb8353c5bfe811dfeec8aa631030f7920da67e15,fixture-root
+X-P103-SHORT,P103,projects/P103-event-recap.edl,cf4f2877e23bc85c0cd25a8dbc4916b53eb773b0e8b5760fab2febe10a349548,P103-v1-frozen,FICTIONAL EVENT RECAP,2026-10-30T09:00:00+09:00,0,10,seconds,0,finals/event-short.mp4,d2a4910e670f6903053a2be9bfcaaee799a32c4ece0edcc58fc817bed8d0f7cb,fixture-root
