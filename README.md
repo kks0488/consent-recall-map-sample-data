@@ -1,6 +1,6 @@
 # Consent Recall Map sample data
 
-Use this fictional project to try the Consent Recall Map v5.1 Skill from an empty UGREEN AI NAS. All people, customers, consent records, projects and deliveries are fictional.
+Use this fictional project to try the Consent Recall Map Skill from an empty UGREEN AI NAS. All people, customers, consent records, projects and deliveries are fictional.
 
 | Folder | What it contains |
 | --- | --- |
@@ -13,14 +13,34 @@ Use this fictional project to try the Consent Recall Map v5.1 Skill from an empt
 ## Try it on your NAS
 
 1. Download and unzip the repository. In Files, upload the inner `consent-recall-map-sample-data/` folder as one project, keeping its folders together. Add an empty `reports/` folder inside it if you want to save a report.
-2. In the Photos web or PC client, add the project's `photos/` and `sources/` under **Settings → Folder scope**. Under **Settings → Intelligent**, enable **People recognition** and **Recognize people in videos**. Under **Categorization → People**, look for the album that contains `blair-interview.mp4`.
-3. Install the Consent Recall Map v5.1 Skill ZIP from the contest entry in Uliya. Select the **Local** model and turn off online search. Open the Skill, select `consents/blair-release-and-withdrawal.md` and the uploaded project folder, and send this request:
+2. Install and enable `consent-recall-map.zip` from the contest entry in Uliya [TESTDAY: exact Skill import and enable controls]. Select the **Local** model and turn off online search. Add “I selected the Local model and turned online search off” to your first request. The Skill records these settings as user-stated in its coverage note.
 
-   > Blair withdrew consent. Read the attached notice and this project folder, then show which delivered files and recipients I should review first.
+### Start with the source list
 
-   Confirm the Blair album when asked. If Photos is still indexing, check Blair's association in `sources/source-index.csv` and explicitly confirm it when prompted. The expected first delivery to review is `event-main.mp4` for Meadow Works.
+1. Open the Skill. Make two separate selections [TESTDAY: exact file and folder picker controls]. Select `consents/blair-release-and-withdrawal.md` as the notice and the uploaded project folder as the read-only scope. Check Blair’s entry in `sources/source-index.csv`, then send both lines together.
 
-The [fixture guide](consent-recall-map-sample-data/fixture-guide.md) explains the other cases. The [SHA-256 manifest](consent-recall-map-sample-data/SHA256SUMS.txt) lists the test files and their checksums.
+   > Run a read-only review of Blair’s withdrawal using the selected notice and project folder. Use the source list and show which deliveries need review first.
+   >
+   > I confirm Blair’s source association in `sources/source-index.csv` for this withdrawal review.
+
+2. The reply should begin `Review first — event-main.mp4 · Meadow Works ·`. Of the nine sample finals, expect four **Confirmed** deliveries (`event-main.mp4`, `event-full.mp4`, `story-main.mp4`, `story-social.mp4`) and three **Cannot verify** rows (`orphan-final.mp4`, `binary-final.mp4`, `unlisted-final.mp4`). The coverage note should account for two more files. `portrait-main.mp4` is outside the withdrawal scope, and `event-short.mp4` ends before the recorded source use begins. See the [fixture guide](consent-recall-map-sample-data/fixture-guide.md).
+3. To try a narrower withdrawal, start a new review with the same folder and select only `consents/blair-screening-withdrawal.md` as the notice. Confirm Blair’s source association for this review again. The first line should begin `Review first — event-full.mp4 · Cedar Lantern ·`. This notice covers only P103 private screenings.
+
+### Optional People album route
+
+Use the same broad notice and project folder and ask for the Photos album route. The notice says, “Withdrawn scope: all appearances under this release, including copies delivered earlier.” Answer the Skill’s question about whether the withdrawal also restricts face recognition. Proceed only if you can confirm that it allows the lookup, and say, “I give separate permission to look up Blair in Photos for this review.” Use the source list if the answer is unclear or the lookup is restricted.
+
+In the Photos web or PC client, add the project’s `photos/` and `sources/` under **Settings → Folder scope**. Under **Settings → Intelligent**, enable **People recognition** and **Recognize people in videos**. Under **Categorization → People**, identify Blair’s group, name the album `Blair`, and check for `blair-interview.mp4`. Explicitly confirm the returned Blair album in the Skill. If the album or video is still indexing, you can confirm the source list and use that route.
+
+### Save the broad-withdrawal report (optional)
+
+With the existing `reports/` folder ready, send this request in the chat with the broad-withdrawal findings.
+
+> Preview saving this report to `reports/blair-withdrawal-review.md` in the project folder. I approve `reports/` as the report destination. Report only, no tags.
+
+Check the full preview and path. Reply, “I approve this exact report text and path.” Approve the save on the device’s workflow screen. Open the saved file at the verified path from the Skill’s receipt.
+
+The [SHA-256 manifest](consent-recall-map-sample-data/SHA256SUMS.txt) lists the test files and their checksums.
 
 ## How the samples were made
 
