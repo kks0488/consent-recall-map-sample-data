@@ -42,6 +42,8 @@ Check the full preview and path. Reply, “I approve this exact report text and 
 
 The [SHA-256 manifest](consent-recall-map-sample-data/SHA256SUMS.txt) lists the test files and their checksums.
 
+See [seven failure patterns](docs/skill-failure-patterns.md) for fictional test cases and the Uliya Skill rules that address them.
+
 ## How the samples were made
 
 The portraits and interview footage are synthetic, including the voices. Production records identify Google Flow and Nano Banana 2 for the 18 additional portraits. Google Content Credentials identify the earlier images and clips as generated media. FFmpeg assembled the playable files and made the two text-only range tests. The [disclosure](DISCLOSURE.md) gives the production details.
