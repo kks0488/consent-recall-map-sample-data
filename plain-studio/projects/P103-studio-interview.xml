@@ -1,0 +1,72 @@
+<?xml version="1.0" ?>
+<xmeml version="4">
+    <project>
+        <name>P103 Studio Interview</name>
+        <children>
+            <sequence id="sequence-1">
+                <name>P103 Studio Interview</name>
+                <duration>200</duration>
+                <rate>
+                    <timebase>25</timebase>
+                    <ntsc>FALSE</ntsc>
+                </rate>
+                <media>
+                    <video>
+                        <format/>
+                        <track>
+                            <clipitem frameBlend="FALSE" id="clipitem-1">
+                                <enabled>TRUE</enabled>
+                                <file id="file-1">
+                                    <pathurl>../sources/blair-interview.mp4</pathurl>
+                                    <name>blair-interview.mp4</name>
+                                    <rate>
+                                        <timebase>25</timebase>
+                                        <ntsc>FALSE</ntsc>
+                                    </rate>
+                                    <duration>1195</duration>
+                                    <timecode>
+                                        <rate>
+                                            <timebase>25</timebase>
+                                            <ntsc>FALSE</ntsc>
+                                        </rate>
+                                        <string>00:00:00:00</string>
+                                        <frame>0</frame>
+                                        <displayformat>NDF</displayformat>
+                                    </timecode>
+                                    <media>
+                                        <video/>
+                                        <audio/>
+                                    </media>
+                                </file>
+                                <name>Blair interview</name>
+                                <rate>
+                                    <timebase>25</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <rate>
+                                    <timebase>25</timebase>
+                                    <ntsc>FALSE</ntsc>
+                                </rate>
+                                <duration>100</duration>
+                                <start>100</start>
+                                <end>200</end>
+                                <in>25</in>
+                                <out>125</out>
+                            </clipitem>
+                        </track>
+                    </video>
+                    <audio/>
+                </media>
+                <timecode>
+                    <rate>
+                        <timebase>25</timebase>
+                        <ntsc>FALSE</ntsc>
+                    </rate>
+                    <string>00:00:00:00</string>
+                    <frame>0</frame>
+                    <displayformat>NDF</displayformat>
+                </timecode>
+            </sequence>
+        </children>
+    </project>
+</xmeml>

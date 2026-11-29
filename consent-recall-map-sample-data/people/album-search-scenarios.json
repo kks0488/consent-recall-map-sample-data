@@ -42,5 +42,40 @@
       "albums": []
     },
     "user_has_not_supplied_confirmed_album": true
+  },
+  "blair_video_comparison": {
+    "person_id": "person-002",
+    "request": "Compare videos from Blair’s user-confirmed existing People album with the source list for this withdrawal review.",
+    "figure_albums_reply": {
+      "albums": [
+        {
+          "album_identity": "fixture-album-blair",
+          "display_name": "Blair",
+          "user_confirmed_person_id": "person-002",
+          "confirmation": "Explicit fictional user confirmation for this returned album"
+        }
+      ]
+    },
+    "search_picture_request": {
+      "album_identity": "fixture-album-blair",
+      "types": [
+        "video"
+      ]
+    },
+    "search_picture_reply": {
+      "files": [
+        {
+          "path": "sources/blair-interview.mp4",
+          "kind": "video",
+          "sha256": "6311a113af8e36879bd65b7e7bf9cf25b69bf6e8bc11c076588f95143a246fae"
+        },
+        {
+          "path": "sources/cam-b-0412.mp4",
+          "kind": "video",
+          "sha256": "cd5e39a633594c346f01d3555e25f01ace49940aa7b7d769e70474525537bd1e"
+        }
+      ],
+      "coverage": "complete within fixture source root"
+    }
   }
 }

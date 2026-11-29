@@ -1,0 +1,2 @@
+person_id,person_name,source_path,kind,capture_time,sha256,association,path_base
+person-002,Blair Rowan,sources/blair-interview.mp4,video,2026-10-20T11:00:00+09:00,6311a113af8e36879bd65b7e7bf9cf25b69bf6e8bc11c076588f95143a246fae,fictional user-confirmed source index; not photo recognition,fixture-root
