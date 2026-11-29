@@ -28,24 +28,7 @@ Use this fictional project to try the Consent Recall Map Skill from an empty UGR
 
 ### Try the plain-studio delivery log
 
-The [studio folder](plain-studio/) has a delivery log with filename, recipient and sent date. From the repository root, run this once to prepare the studio media using FFmpeg with libx264.
-
-```sh
-mkdir -p plain-studio/finals
-test -e plain-studio/sources/blair-interview.mp4 ||
-  cp consent-recall-map-sample-data/sources/blair-interview.mp4 plain-studio/sources/
-cd plain-studio
-ffmpeg -nostdin -v error -n -f lavfi \
-  -i 'color=c=0x192631:s=640x360:r=25:d=4' \
-  -vf 'drawbox=x=64:y=154:w=512:h=52:color=0x477d83:t=fill,drawbox=x=64:y=222:w=160:h=4:color=0xcbdede:t=fill' \
-  -an -c:v libx264 -threads 2 -movflags +faststart finals/studio-intro.mp4
-ffmpeg -nostdin -v error -n -i finals/studio-intro.mp4 \
-  -ss 1 -t 4 -i sources/blair-interview.mp4 \
-  -filter_complex '[1:v]scale=640:360:force_original_aspect_ratio=decrease,pad=640:360:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=25[excerpt];[0:v][excerpt]concat=n=2:v=1:a=0[out]' \
-  -map '[out]' -an -c:v libx264 -threads 2 -movflags +faststart finals/studio-interview.mp4
-```
-
-Run `shasum -a 256 -c SHA256SUMS` from `plain-studio/` to compare with the [reference checksums](plain-studio/SHA256SUMS). FFmpeg builds can encode the videos differently.
+The studio folder is ready to upload.
 
 Upload `plain-studio/` as a separate project. Select its withdrawal notice and folder. Confirm Blair’s source association from `sources/source-index.csv` and send the following message.
 
@@ -82,7 +65,9 @@ See [seven failure patterns](docs/skill-failure-patterns.md) for fictional test 
 
 ## Test evidence
 
-The v5.4.2 simulation passed **378/378** base checks, **18/18** sample checks and **40/42** variants. The edit-export simulation read **9** of **17** public samples, gave reasons for leaving **8** unverified and had **0** results marked incorrect. Device testing is pending.
+The v5.4.2 simulation passed **378/378** base checks and **18/18** sample checks. The grader passed 18 of 42 harder variants. We reviewed the other 24 runs ourselves and accepted 22. In 13, the test script left the face-recognition question unanswered, so the Skill waited without looking anything up. In 9, the answers were correct, but the grader had not expected them. One example was setup steps in Korean. Two did not pass.
+
+The edit-export simulation read **9** of **17** public samples, gave reasons for leaving **8** unverified and had **0** results marked incorrect. Device testing is pending.
 
 - [v5.4.2 static check, simulation results and ZIP checksum](evidence/v5.4.2/simulation-summary.md)
 - [Public edit exports, licenses and results](real-exports/README.md)

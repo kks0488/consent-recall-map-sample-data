@@ -22,3 +22,24 @@ The [v5.4.2 results](evidence/v5.4.2/simulation-summary.md) report a static pack
 The generated photographs retain their Google Content Credentials. The [fixture guide](consent-recall-map-sample-data/fixture-guide.md) describes what to expect when trying the Skill.
 
 The Consent Recall Map contributors license the fictional samples under [CC BY 4.0](LICENSE). The public exports retain their [upstream licenses](real-exports/NOTICE.md).
+
+## Rebuild the plain-studio videos
+
+To rebuild both finals, start at the repository root with an empty `plain-studio/finals/` folder. Use FFmpeg with libx264.
+
+```sh
+mkdir -p plain-studio/finals
+test -e plain-studio/sources/blair-interview.mp4 ||
+  cp consent-recall-map-sample-data/sources/blair-interview.mp4 plain-studio/sources/
+cd plain-studio
+ffmpeg -nostdin -v error -n -f lavfi \
+  -i 'color=c=0x192631:s=640x360:r=25:d=4' \
+  -vf 'drawbox=x=64:y=154:w=512:h=52:color=0x477d83:t=fill,drawbox=x=64:y=222:w=160:h=4:color=0xcbdede:t=fill' \
+  -an -c:v libx264 -threads 2 -movflags +faststart finals/studio-intro.mp4
+ffmpeg -nostdin -v error -n -i finals/studio-intro.mp4 \
+  -ss 1 -t 4 -i sources/blair-interview.mp4 \
+  -filter_complex '[1:v]scale=640:360:force_original_aspect_ratio=decrease,pad=640:360:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=25[excerpt];[0:v][excerpt]concat=n=2:v=1:a=0[out]' \
+  -map '[out]' -an -c:v libx264 -threads 2 -movflags +faststart finals/studio-interview.mp4
+```
+
+Run `shasum -a 256 -c SHA256SUMS` from `plain-studio/` to compare with the [reference checksums](plain-studio/SHA256SUMS). FFmpeg builds can encode the videos differently.
