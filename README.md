@@ -1,6 +1,6 @@
 # Consent Recall Map sample data
 
-What you'll see: **Review first** names `event-main.mp4` for Meadow Works, with four **Confirmed** deliveries, three **Cannot verify** rows and three more files explained in coverage.
+What you'll see with ordinary records: an edit file and a delivery sheet give the recipient, an edit range to check and **Needs confirmation — edit record only**, with the delivered position **Unknown**. Try this with `plain-studio/` or [your own project](docs/run-on-your-own-project.md). The full sample also keeps export records, so it shows more: **Review first** names `event-main.mp4` for Meadow Works, with four **Confirmed** deliveries, three **Cannot verify** rows and three more files explained in coverage.
 
 The walkthrough uses fictional people, companies and records. The separate edit exports come from public projects.
 
@@ -14,11 +14,17 @@ The walkthrough uses fictional people, companies and records. The separate edit 
 
 ## Try it on your NAS
 
-1. Download this repository as a ZIP (Code → Download ZIP) and unzip it. In Files, upload the `consent-recall-map-sample-data/` folder inside the extracted repository folder.
+1. Download this repository as a ZIP (Code → Download ZIP) and unzip it. GitHub's ZIP unpacks to an outer folder. The real project folder, `consent-recall-map-sample-data/`, is inside that outer folder, and `plain-studio/` sits next to it at the same level. In Files, upload `consent-recall-map-sample-data/` itself, not the outer folder. The outer folder also holds `evidence/` and `real-exports/`, which do not belong in the review.
 
    You should see: One project folder with its subfolders intact.
 
 2. Import and enable the [v5.4.2 Skill ZIP](evidence/v5.4.2/consent-recall-map.zip) in Uliya. Select Local and turn off online search.
+
+   This ZIP and the `consent-recall-map.zip` attached to the Devpost entry are the same file. Both have this SHA-256:
+
+   `80b03fcff54d3c7d6eea373f8598864a0375067af12f756e2bb523234cd3f907`
+
+   The value is also in the [checksum file](evidence/v5.4.2/consent-recall-map.zip.sha256).
 
    You should see: Consent Recall Map available in Uliya.
 
@@ -39,6 +45,8 @@ The walkthrough uses fictional people, companies and records. The separate edit 
 2. Check the reply after “This step is review only.”
 
    You should see: **Review first** names `event-main.mp4` for Meadow Works.
+
+   In the reply, `Play [10,15) s` means start at second 10 and stop before second 15, and **Cannot verify** means a record the Skill needs is missing or unclear, not that the file is clear.
 
    Pass = Meadow Works first, four **Confirmed** and three **Cannot verify**.
 
@@ -71,13 +79,15 @@ Next time, save the exact edit snapshot and an export record linking it to the f
 
 ### Optional album comparison
 
-Compare a People album you named with the paperwork. To prepare the album, add `photos/` and `sources/` to Photos and enable recognition for photos and videos. Name the album `Blair` when it appears. Skip this section if Photos is still indexing.
+Compare a People album you named with the paperwork. To prepare the album, in Photos on web or PC open **Settings → Folder scope → +** and add `photos/` and `sources/`. In **Settings → Intelligent**, enable **People recognition** and **Recognize people in videos**. In **Categorization → People**, name the album `Blair` when it appears. Skip this section if Photos is still indexing.
+
+Photos does the people recognition on these clips, before and outside the Skill. The broad sample notice includes a permission for this lookup. That sentence is part of the fictional sample.
 
 1. In the broad-withdrawal chat, ask the Skill to compare the `Blair` album with the source list.
 
    You should see: The Skill quotes the notice’s permission and asks you to approve the lookup.
 
-   If the notice is silent, the Skill asks whether the withdrawal restricts face recognition. Answer “No” if there’s no restriction. If you’re unsure, keep the source-list findings.
+   If the notice is silent, the Skill asks whether the withdrawal restricts face recognition. If you are not sure what the person agreed to, say so and stay with the source list. The Skill then stops the comparison and keeps the source-list findings. Continue only if the notice or another record shows the person agreed to this lookup.
 
 2. Paste this to approve the lookup.
 
@@ -101,6 +111,10 @@ Compare a People album you named with the paperwork. To prepare the album, add `
 
    You should see: In the simulation, confirming the clip added `teaser-main.mp4` for Juniper Post through P105 and delivery `D009`. The reply showed five **Confirmed** deliveries, with Meadow Works still first.
 
+7. Leave Photos as you found it. The Skill did not change your Photos settings, but the preparation for this section did. In **Settings → Intelligent**, set **People recognition** and **Recognize people in videos** back to how they were before. In **Settings → Folder scope**, take out `photos/` and `sources/` if you added them only for this test. In **Categorization → People**, undo the `Blair` name if you gave it only for this test.
+
+   You should see: The folder scope and recognition settings you had before you started.
+
 ### Save the broad-withdrawal report (optional)
 
 Create an empty `reports/` folder inside the project. Paste this request in the chat with the broad-withdrawal findings.
@@ -118,6 +132,10 @@ If you request tags, review and separately approve the exact targets and propose
 The [SHA-256 manifest](consent-recall-map-sample-data/SHA256SUMS.txt) lists the test files and their checksums.
 
 See [seven failure patterns](docs/skill-failure-patterns.md) for fictional test cases and the Uliya Skill rules that address them.
+
+## Run it on your own project
+
+The Skill reviews one project folder at a time. Most studios will see **Needs confirmation — edit record only** first: the recipient and an edit range to check, with the position in the delivered file **Unknown**. [What to prepare, which edit formats it reads, the message to paste and the labels to expect](docs/run-on-your-own-project.md).
 
 ## Test evidence
 
