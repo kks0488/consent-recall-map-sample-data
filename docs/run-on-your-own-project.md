@@ -1,6 +1,6 @@
 # Run it on your own project
 
-The Skill reviews one project folder at a time. If a person appears in several projects, run one review per project folder and save one report per project.
+The Skill reads your saved records without rendering the video again. It reviews one project folder at a time. If a person appears in several projects, run one review per project folder and save one report per project.
 
 Most studios will see **Needs confirmation — edit record only** first. That gives you the recipient and an edit range to check. The position in the delivered file stays **Unknown**, so you play the delivered file to find the scene. **Confirmed** needs records most studios do not keep yet: an export record, the edit snapshot from export time, and the final's SHA-256.
 
