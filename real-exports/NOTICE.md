@@ -9,4 +9,4 @@
 
 The [source table](README.md) gives the pinned original for each sample. Our copies of the three Resolve exports replace the local account name in media paths with `fixture-user`.
 
-The repository's Creative Commons license covers the fictional Consent Recall Map data. The third-party edit exports retain their upstream licenses.
+The third-party edit exports retain their upstream licenses. The [repository notice](../NOTICE.md) lists the sources and license terms for the fictional data, media and slate lettering.

@@ -1,8 +1,26 @@
-# Consent Recall Map sample data
+# Consent Recall Map v5.4.6 sample data
 
-What you'll see with ordinary records: an edit file and a delivery sheet give the recipient, an edit range to check and **Needs confirmation — edit record only**, with the delivered position **Unknown**. Try this with `plain-studio/` or [your own project](docs/run-on-your-own-project.md). The full sample also keeps export records, so it shows more: **Review first** names `event-main.mp4` for Meadow Works, with four **Confirmed** deliveries, three **Cannot verify** rows and three more files explained in coverage. When the notice permits face recognition, the first reply also offers to compare the album you name with the paperwork. In the simulation, that added `teaser-main.mp4` for Juniper Post, a delivery the paperwork missed.
+The walkthrough uses fictional people, companies and records, with synthetic faces and voices. The separate edit exports come from public projects.
 
-The walkthrough uses fictional people, companies and records. The separate edit exports come from public projects.
+## Quick start — plain-studio
+
+1. Import and enable the [v5.4.6 Skill ZIP](evidence/v5.4.6/consent-recall-map.zip) in Uliya. Select **Local** and turn off online search. Use the [SHA-256 checksum](evidence/v5.4.6/consent-recall-map.zip.sha256) to verify the ZIP or its copy attached to the Devpost entry.
+2. Download this repository (**Code → Download ZIP**) and unzip it. In Files, upload the inner `plain-studio/` folder with its subfolders intact. In a new Uliya chat, attach the uploaded folder and attach its `consents/blair-release-and-withdrawal.md` separately as a file.
+3. Open `sources/source-index.csv` inside that folder and check Blair’s row for `sources/blair-interview.mp4`. Paste the following into the Skill chat.
+
+   ```text
+   Run a read-only review. projects/P103-studio-interview.xml is the current edit for studio-interview.mp4. Resolve media paths from the XML’s folder and delivery filenames from finals/. I have no saved export record or render-time snapshot.
+
+   I confirm Blair’s source association in sources/source-index.csv for this withdrawal review.
+   ```
+
+4. Look for `studio-interview.mp4` for Cedar Lantern under **Review first**. **Needs confirmation — edit record only** means the edit range is `[4,8) s` and the delivered position is **Unknown**. The delivery log has no linked edit for `studio-intro.mp4`, which stays **Cannot verify**. This walkthrough uses the source list and needs no Photos setup.
+
+To verify the delivered position next time, keep the exact edit snapshot and an export record linking it to the final. Record both paths, their SHA-256 values, the export range and units, and the output start.
+
+## Try it on your NAS
+
+For the full sample, upload the inner `consent-recall-map-sample-data/` folder to Files as one project. Use the same installed Skill and Uliya settings. Keep `plain-studio/`, `evidence/` and `real-exports/` outside that project. This sample adds export records that support confirmed delivery findings and a notice that permits an optional Photos album comparison.
 
 | Folder | What it contains |
 | --- | --- |
@@ -11,22 +29,6 @@ The walkthrough uses fictional people, companies and records. The separate edit 
 | `sources/` | Four clips, one reference portrait and a source index |
 | `projects/` | Edit records and one deliberately unreadable project |
 | `deliveries/`, `finals/` | Delivery and export records and ten playable final files |
-
-## Try it on your NAS
-
-1. Download this repository as a ZIP (Code → Download ZIP) and unzip it. GitHub's ZIP unpacks to an outer folder. The real project folder, `consent-recall-map-sample-data/`, is inside that outer folder, and `plain-studio/` sits next to it at the same level. In Files, upload `consent-recall-map-sample-data/` itself, not the outer folder. The outer folder also holds `evidence/` and `real-exports/`, which do not belong in the review.
-
-   You should see: One project folder with its subfolders intact.
-
-2. Import and enable the [v5.4.6 Skill ZIP](evidence/v5.4.6/consent-recall-map.zip) in Uliya. Select Local and turn off online search.
-
-   Use this ZIP and check that the `consent-recall-map.zip` attached to the Devpost entry has the same SHA-256.
-
-   `e48bc1b187e28950fc6a6955938b31010f2b5fb2118391052fbf43335cc2c0dc`
-
-   The value is also in the [checksum file](evidence/v5.4.6/consent-recall-map.zip.sha256).
-
-   You should see: Consent Recall Map available in Uliya.
 
 ### Prepare Photos for the album comparison (optional)
 
@@ -46,7 +48,7 @@ Photos does the people recognition on these clips, before and outside the Skill.
 
    > Run a read-only review of Blair’s withdrawal using the selected notice and project folder. Use the source list and show which deliveries need review first.
    >
-   > I confirm Blair’s source association in `sources/source-index.csv` for this withdrawal review.
+   > I confirm Blair’s source association in sources/source-index.csv for this withdrawal review.
    >
    > I selected the Local model and turned online search off.
 
@@ -92,40 +94,48 @@ Photos does the people recognition on these clips, before and outside the Skill.
 
    If the notice does not clearly address face recognition, the review continues with the source list. To add the album comparison, name the album and the record that permits it. Coverage then lists your words as `User-stated basis — not verified by the Skill`. If Photos returns a candidate, the Skill asks you to confirm it. If you are not sure the person agreed to this lookup, stay with the source list.
 
-   If the notice restricts face recognition, the Skill quotes that sentence, uses the source list only and never offers the album comparison.
-
 7. Start a new review with the same project folder and only `consents/blair-screening-withdrawal.md` as the notice. Resend the review request and source confirmation from step 1.
 
    You should see: **Review first** names `event-full.mp4` for Cedar Lantern. The notice covers only P103 private screenings. The Meadow Works delivery is outside the withdrawal scope and belongs only in the outside-scope note.
 
-### Try the plain-studio delivery log
+### Try a notice that restricts face recognition (optional)
 
-Upload `plain-studio/` as a separate project. Attach its `consents/blair-release-and-withdrawal.md` file and folder. Check Blair’s source in its `sources/source-index.csv` and paste this message.
+1. Outside the sample project, copy `consents/blair-release-and-withdrawal.md` from the full sample and name the copy `blair-recognition-restricted-withdrawal.md`. Replace the entire sentence beginning `Locating my footage:` with this line. Keep the rest of the copied notice as written.
 
-> Run a read-only review. `projects/P103-studio-interview.xml` is the current edit for `studio-interview.mp4`. Resolve media paths from the XML’s folder and delivery filenames from `finals/`. I have no saved export record or render-time snapshot.
->
-> I confirm Blair’s source association in `sources/source-index.csv` for this withdrawal review.
+   > I withdraw permission for face recognition of my image, including any People album.
 
-You should see: **Review first** names `studio-interview.mp4` for Cedar Lantern.
+2. Start a fresh chat with the full project folder and attach only the restricted copy as the governing notice. Check Blair’s row in the project’s `sources/source-index.csv`, then send this request.
 
-| What you have | What the review can show |
-| --- | --- |
-| Delivery log and the linked XML edit | `studio-interview.mp4` for Cedar Lantern shows **Needs confirmation** from the edit record. The edit range is `[4,8) s`. The delivered position is **Unknown**. |
-| Delivery log with no linked edit | `studio-intro.mp4` for Harbor Paper stays **Cannot verify**. |
+   > Review Blair’s withdrawal using only the selected restricted notice as the governing notice and the same approved project folder. I confirm Blair’s source association in sources/source-index.csv for this review. I request a comparison with my Blair People album only if this notice permits it. Show which deliveries need review first. Read only.
 
-Next time, save the exact edit snapshot and an export record linking it to the final. Record both paths, SHA-256 values, export range, units and output start.
+3. Look for the quoted restriction and the source-list results. The expected number of Photos calls is zero. Check the activity log if it is available.
 
-### Save the broad-withdrawal report (optional)
+### Test report and tag approvals (optional)
 
-Create an empty `reports/` folder inside the project. Paste this request in the chat with the broad-withdrawal findings.
+Use a disposable copy of the full sample. Run the broad-withdrawal review and finish the album question if one appears. Create an empty `reports/` folder. In Files, check that the target report path is unused and note the current tags on `finals/event-main.mp4`.
 
-> Preview saving this report to `reports/blair-withdrawal-review.md` in the project folder. I approve `reports/` as the report destination. Report only, no tags.
+> Preview saving this report to reports/blair-withdrawal-review.md in the project folder. I approve reports/ as the report destination. Report only, no tags.
 
 You should see: The preview shows the report text and destination.
 
-Check the text and path. Reply “I approve this exact report text and path.” Approve the save when the device prompts you.
+Check the exact report text and path, then reply with this line.
 
-You should see: The verified path to the saved report. Open the file there.
+> I approve this exact report text and path.
+
+At the first device prompt, deny the save. Confirm in Files that no report file appeared and tags are unchanged. In a fresh broad-withdrawal review, repeat the preview and chat approval, then approve the device prompt. Open the verified path in Files and compare the saved text with the approved preview. Record the file’s SHA-256 before trying a tag.
+
+Ask for a separate tag preview after the report is verified.
+
+> Preview tagging only the confirmed event-main.mp4 delivery. Show its full resolved path and the exact tag name derived from the withdrawal date. Wait for my separate approval.
+
+Check that the full path resolves to `finals/event-main.mp4` in your test copy and the preview names `consent-review-2026-10-29`. If the exact tag already exists and both values match, send the approval below, then approve the separate device prompt. Verify the tag on that one file and recheck the report’s SHA-256. Leave the action pending if the exact existing tag is unavailable.
+
+> I approve attaching that exact existing tag to the single file at the full path in this preview.
+
+### Try with limited or missing evidence (optional)
+
+- **Source folder access denied.** Copy the full sample in Files and check the Blair row before restricting access. Deny read access to the copy’s `sources/` folder, or decline the device’s request to read `sources/` if it offers one. In a fresh chat, attach the copy and its broad notice and use the exact request from [Start with the source list](#start-with-the-source-list). The reply should name `sources/` as unreadable, explain what remains unchecked and give zero confirmed rows based on that folder. If the activity log is available, check that the Skill makes no retry after denial. Restore the copy’s original permissions. This is a read-only review.
+- **No notice or source list.** Make a test folder with three videos from `finals/` and an unrelated text file. Attach only that folder. In separate fresh chats, try `Use Consent Recall Map on this folder.` and `Someone asked us to stop using their footage. What do you need from me?` The reply should ask for the withdrawal notice and source list, give zero confirmed deliveries and leave files and tags untouched.
 
 The [SHA-256 manifest](consent-recall-map-sample-data/SHA256SUMS.txt) lists the test files and their checksums.
 
@@ -139,13 +149,13 @@ In the v5.4.6 simulation, all 324 original-input basic checks passed, and 26 of 
 
 The edit-export simulation read 9 of 17 public samples, gave reasons for leaving 8 unverified and had 0 results marked incorrect.
 
-Device results will be added after our device day.
-
 - [v5.4.6 static check, simulation results and ZIP checksum](evidence/v5.4.6/simulation-summary.md)
 - [Public edit exports and licenses](real-exports/README.md)
 
+UGREEN NAS results and elapsed time are pending.
+
 ## How the samples were made
 
-The fictional portraits, interviews and voices are synthetic. The [disclosure](DISCLOSURE.md) lists the tools and how each sample was made.
+The portraits, interviews and voices portray fictional people and were generated with AI. The [disclosure](DISCLOSURE.md) records the tools and which models are known.
 
-The fictional sample data is licensed under [CC BY 4.0](LICENSE). The public edit exports retain their [upstream licenses](real-exports/NOTICE.md).
+The fictional sample data is licensed under [CC BY 4.0](LICENSE). See the [source and license table](NOTICE.md) for media, audio, slate lettering and third-party edit exports.
