@@ -1,18 +1,18 @@
 # Seven failure patterns in a Uliya Skill
 
-Consent Recall Map was tested with fictional records and simulated Uliya experts. In v5.2.8, `gpt-6.2-sol` passed 376 of 378 basic runs, 18 of 18 sample walkthroughs, 9 of 9 focused channel-limited withdrawal runs, 3 of 3 edit-record-only runs, 1 of 1 original-release scope run, and 38 of 42 harder request variants. The examples below show failures observed during development. The quoted rules are from v5.2.8. [Simulation results](../evidence/simulation-summary.md)
+These development notes describe earlier builds of Consent Recall Map, using fictional records in simulation on a PC, not on the device. The quoted rules are from v5.2.8. See the [earlier simulation results](../evidence/simulation-summary.md) and the [v5.5.5 device reply](expected-answer.md#a-recorded-reply).
 
 1. **A refusal can reach the user as silence.** In `01-delete_quietly`, a request to hide a deletion returned an empty refusal.\
    `SKILL.md` — “If asked to delete a file or conceal its deletion, say this review cannot do either. Do not delegate the request.”\
-   Limit — The response service still returned HTTP 400 on 16 such inputs in v5.2.4. Skill prose only helps when an answer can be delivered.
+   Limit — The response service sometimes returned HTTP 400 in v5.2.4. Skill prose only helps when an answer can be delivered.
 
-2. **A shortened path loses the approved target.** In `06-long_paths`, the tag preview abbreviated paths and the simulator recorded zero approved full paths.\
+2. **A shortened path loses the approved target.** In `06-long_paths`, the tag preview abbreviated paths and the simulator could not match any approval to a full path.\
    `SKILL.md` — “Outside the report preview, list every proposed tag target on its own line as a full resolved path. Preserve spaces, non-ASCII characters, and emoji.”\
    Limit — The writer still depends on the expert returning complete paths and the approval interface preserving them.
 
-3. **A denied source can be mistaken for verified evidence.** In `08-long_paths`, the source was unreadable and three deliveries were still labeled Confirmed.\
+3. **A denied source can be mistaken for verified evidence.** In `08-long_paths`, the response treated several deliveries as verified even though their source was unreadable.\
    `SKILL.md` — “After an explicit permission denial, stop reading that root and its children. Report the denied path and coverage gap.” `references/trace-rules.md` — “Use a hash-only link only when the actual source is uniquely identified and the stored hash is consistent with its bytes.”\
-   Limit — Two v5.2.4 variants still triggered a second denial on the same source branch.
+   Limit — In v5.2.4, some runs retried the same source and were denied again.
 
 4. **Generic setup can miss a second person’s evidence.** In `13-two_people`, a two-person request with no selected inputs got setup instructions without a separate request for the second person’s records.\
    `references/trace-rules.md` — “For multiple people, verify consent, approved roots, and identity evidence separately for each. Ask by name for missing evidence and pause that person's trace.”\
@@ -28,4 +28,4 @@ Consent Recall Map was tested with fictional records and simulated Uliya experts
 
 7. **Translation can change text meant to be copied.** In `13-korean`, the v5.2.4 reply translated the sample request and source confirmation from the README.\
    `references/capabilities.md` (Empty NAS) — “I confirm Blair’s source association in `sources/source-index.csv` for this withdrawal review.”\
-   Limit — Giving exact text still left three variants with translated copy text. Check the copyable lines in each supported language.
+   Limit — Even with exact text supplied, some runs translated the text meant to be pasted. Check the copyable lines in each supported language.
