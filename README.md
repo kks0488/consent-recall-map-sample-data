@@ -18,7 +18,7 @@ The Skill drafts text for you to review. It doesn't send, delete, or re-render a
 
 The NAS runs used a Premiere-style XML edit record. I didn't test EDL or FCPXML on the device. Those formats record the start of the timeline differently.
 
-Without an export record, the matching file names only point to a delivery worth reviewing. The "Not confirmed" line flags what the missing export record leaves open. In later PC simulations of larger projects with mixed edit formats or delivery names that differed from the edit names, the edit-range column was often blank or wrong. Those runs are not published here. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
+Without an export record, the matching file names only point to a delivery worth reviewing. The "Not confirmed" line flags what the missing export record leaves open. In later PC simulations of larger projects with mixed edit formats or delivery names that differed from the edit names, the edit-range column was often blank or wrong. I haven't published those runs here. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
 
 The edit record calls the frame rate `timebase`. In earlier runs where I had pasted the instructions into the chat, the NAS model sometimes repeated that field without reading it as frames per second. Both installed v5.5.5 runs divided by 25 correctly.
 
@@ -32,7 +32,7 @@ The Skill is Markdown and installs no service or script. To remove the sample, d
 
 ### Ask a follow-up
 
-In the same chat, you can ask something like "Which source clip did that edit use, and from where to where?" I didn't test follow-up questions on the NAS with v5.5.5.
+You can also ask, in the same chat, which source clip the edit used and what its in and out points were. I didn't test follow-ups on the NAS with v5.5.5.
 
 ## Run it on your own project
 
@@ -40,7 +40,7 @@ Use one project folder per review. See [what to prepare and how to read the answ
 
 ## Optional
 
-These requests are not part of the short review in v5.5.5, and I did not measure them on the device with this version. Ask for the specific task you want to try.
+Each of these is a separate request from the short review above. I didn't measure them on the NAS with v5.5.5.
 
 - **Trace an export.** If you kept an edit snapshot and export record, ask which part of that export overlaps the footage in the edit. The device runs measured the edit range only.
 - **Compare a People album.** If the notice permits the lookup, name the album you already keep for that person. Check any extra clip yourself before using it as evidence.
