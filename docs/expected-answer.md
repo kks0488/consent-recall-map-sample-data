@@ -25,4 +25,4 @@ v5.5.5 installed from Skill Hub, device model Qwen 3.5 35B, December 4, 6 min 47
 >
 > Not confirmed: Whether Blair Rowan's footage was actually included in the delivered studio-interview.mp4 file (no export or delivery record shows the exact position inside the delivered file).
 
-The reply also carried the two-row table above and ended by asking whether to save the table or draft a message.
+The reply also had a two-row table with the same files, recipients, dates and ranges, plus a "Check next" column, and ended by asking whether to save the table or draft a recall message for each recipient.

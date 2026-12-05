@@ -26,6 +26,6 @@ These development notes describe earlier builds of Consent Recall Map, using fic
    `references/report-and-recovery.md` — “For each separate evidence gap, name the exact final filename, delivery ID if known, and specific missing or unreadable evidence together.”\
    Limit — A well-labeled gap still needs the missing record before anyone can verify the delivery.
 
-7. **Translation can change text meant to be copied.** In `13-korean`, the v5.2.4 reply translated the sample request and source confirmation from the README.\
+7. **Translation can change text meant to be copied.** In `13-korean`, the v5.2.4 reply translated the sample request and source confirmation from that build's README.\
    `references/capabilities.md` (Empty NAS) — “I confirm Blair’s source association in `sources/source-index.csv` for this withdrawal review.”\
    Limit — Even with exact text supplied, some runs translated the text meant to be pasted. Check the copyable lines in each supported language.

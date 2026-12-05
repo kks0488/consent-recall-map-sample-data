@@ -15,7 +15,7 @@ The device walkthrough used Premiere-style XML (xmeml). Export the sequence with
 
 ## Read the answer
 
-The first sentences name the file to check first. The table gives the delivery details, the range in the edit and the range in the source clip. For a match based on the sequence name, look for “matched by name” in the Evidence column. If the link is missing, look for dashes in both range columns and check the delivered copy manually. Compare with the [sample answer](expected-answer.md).
+The first sentences name the file to check first. The table gives the delivery details, the range in the edit and the range in the source clip. If the delivery is tied to the edit only by a similar file name, the Evidence column may show just the edit file, so confirm that match yourself. If the link is missing, look for dashes in both range columns and check the delivered copy manually. Compare with the [sample answer](expected-answer.md).
 
 ## Trace an export (optional)
 

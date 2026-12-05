@@ -8,7 +8,7 @@
 2. Start a new chat. Attach the `plain-studio` folder and `plain-studio/consents/blair-release-and-withdrawal.md`, then ask: **"Who needs review after Blair Rowan withdrew consent?"**
 3. Compare the reply with the [expected answer](docs/expected-answer.md). It should name `studio-interview.mp4`, sent to Cedar Lantern on 2026-10-30, with Blair's footage at **4–8 s in the edit**, and list `studio-intro.mp4`, sent to Harbor Paper on 2026-10-28, with no edit record linked to it. The sample has no export record, so the reply also says that the position inside the delivered file is not confirmed.
 
-On December 4, I ran the installed v5.5.5 Skill twice with the NAS's own model, Qwen 3.5 35B. One run took 6 min 47 s and the other took about 7 minutes. Both got the two delivery rows and the edit range right. The two replies were worded differently, and the second went a step too far: it told one recipient to delete the copy before anything showed the footage was in it. So compare the rows and numbers, and treat the advice column as a draft. That's two runs on this small sample.
+On December 4, I ran the installed v5.5.5 Skill twice with the NAS's own model, Qwen 3.5 35B. One run took 6 min 47 s and the other took about 7 minutes. Both got the two delivery rows and the edit range right. The two replies were worded differently, and the second went a step too far: its advice column said Cedar Lantern should delete its copy before anything showed the footage was in it. So compare the rows and numbers, and treat the advice column as a draft. That's two runs on this small sample.
 
 The Skill drafts text for you to review. It doesn't send, delete, or re-render anything.
 
@@ -18,7 +18,7 @@ The Skill drafts text for you to review. It doesn't send, delete, or re-render a
 
 The NAS runs used a Premiere-style XML edit record. I didn't test EDL or FCPXML on the device. Those formats record the start of the timeline differently.
 
-Without an export record, the matching file names only point to a delivery worth reviewing. The "Not confirmed" line flags what the missing export record leaves open. On a PC, I simulated larger projects with mixed edit formats or delivery names that differed from the edit names. The edit-range column often came back blank or wrong. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
+Without an export record, the matching file names only point to a delivery worth reviewing. The "Not confirmed" line flags what the missing export record leaves open. In later PC simulations of larger projects with mixed edit formats or delivery names that differed from the edit names, the edit-range column was often blank or wrong. Those runs are not published here. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
 
 The edit record calls the frame rate `timebase`. In earlier runs where I had pasted the instructions into the chat, the NAS model sometimes repeated that field without reading it as frames per second. Both installed v5.5.5 runs divided by 25 correctly.
 
@@ -32,7 +32,7 @@ The Skill is Markdown and installs no service or script. To remove the sample, d
 
 ### Ask a follow-up
 
-In the same chat, you can ask something like "Which source clip did that edit use, and from where to where?" I didn't time follow-ups on the NAS.
+In the same chat, you can ask something like "Which source clip did that edit use, and from where to where?" I didn't test follow-up questions on the NAS with v5.5.5.
 
 ## Run it on your own project
 
