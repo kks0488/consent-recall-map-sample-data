@@ -12,7 +12,7 @@ On December 4, I ran the installed v5.5.5 Skill twice with the NAS's own model, 
 
 The Skill drafts text for you to review. It doesn't send, delete, or re-render anything.
 
-[Download plain-studio.zip](<release link>) · SHA-256 `ab226a17bd30ab4367ed41727ae8a3c83ba60f61af431b217acca13431c20342` · all people and clients in the sample are fictional.
+[Download plain-studio.zip](https://github.com/kks0488/consent-recall-map-sample-data/releases/download/v5.5.5/plain-studio.zip) · SHA-256 `ab226a17bd30ab4367ed41727ae8a3c83ba60f61af431b217acca13431c20342` · all people and clients in the sample are fictional.
 
 ## Known limits in v5.5.5, and what comes next
 
