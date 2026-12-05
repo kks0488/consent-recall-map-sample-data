@@ -8,7 +8,7 @@
 2. Start a new chat. Attach the `plain-studio` folder and `plain-studio/consents/blair-release-and-withdrawal.md`, then ask: **"Who needs review after Blair Rowan withdrew consent?"**
 3. Compare the reply with the [expected answer](docs/expected-answer.md). It should name `studio-interview.mp4`, sent to Cedar Lantern on 2026-10-30, with Blair's footage at **4–8 s in the edit**, and list `studio-intro.mp4`, sent to Harbor Paper on 2026-10-28, with no edit record linked to it. The sample has no export record, so the reply also says that the position inside the delivered file is not confirmed.
 
-On December 4, I ran the installed v5.5.5 Skill twice with the NAS's own model, Qwen 3.5 35B. One run took 6 min 47 s and the other took about 7 minutes. Both found the right edit range. The local model can phrase the answer differently each time, so I'd compare the rows and numbers. That's two runs on this small sample.
+On December 4, I ran the installed v5.5.5 Skill twice with the NAS's own model, Qwen 3.5 35B. One run took 6 min 47 s and the other took about 7 minutes. Both got the two delivery rows and the edit range right. The two replies were worded differently, and the second went a step too far: it told one recipient to delete the copy before anything showed the footage was in it. So compare the rows and numbers, and treat the advice column as a draft. That's two runs on this small sample.
 
 The Skill drafts text for you to review. It doesn't send, delete, or re-render anything.
 
@@ -18,9 +18,9 @@ The Skill drafts text for you to review. It doesn't send, delete, or re-render a
 
 The NAS runs used a Premiere-style XML edit record. I didn't test EDL or FCPXML on the device. Those formats record the start of the timeline differently.
 
-Without an export record, the Skill matches a delivery to an edit by file name and puts the uncertainty in the "Not confirmed" line. On a PC, I simulated larger projects with mixed edit formats or delivery names that differed from the edit names. The edit-range column often came back blank or wrong. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
+Without an export record, the matching file names only point to a delivery worth reviewing. The "Not confirmed" line flags what the missing export record leaves open. On a PC, I simulated larger projects with mixed edit formats or delivery names that differed from the edit names. The edit-range column often came back blank or wrong. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
 
-One edit record calls the frame rate `timebase`. The NAS model sometimes repeated that field without reading it as frames per second. The next version spells out what the field means.
+The edit record calls the frame rate `timebase`. In earlier runs where I had pasted the instructions into the chat, the NAS model sometimes repeated that field without reading it as frames per second. Both installed v5.5.5 runs divided by 25 correctly.
 
 I also tried saving twice in a chat where I'd pasted the instructions. The NAS asked for approval before each write, as expected. Both attempts ended with "A folder with the same name exists." I haven't tried saving from the installed v5.5.5 Skill, so there's no saved report or read-back to show.
 
@@ -28,7 +28,7 @@ I also tried saving twice in a chat where I'd pasted the instructions. The NAS a
 
 Ask Uliya, "Please uninstall the skill 49518753/consent-recall-map." It replies that the Skill has been uninstalled. I did this on the test NAS on December 4 and then reinstalled the same version.
 
-The Skill is Markdown and installs no service or script. To remove the sample, delete `plain-studio` from your Personal Folder. If you approved a save, the report is a single file at the path shown in the approval prompt. Delete that file to remove the report.
+The Skill is Markdown and installs no service or script. To remove the sample, delete `plain-studio` from your Personal Folder. After a successful save, the report would be a single file at the path shown in the approval prompt, and deleting that file removes it.
 
 ### Ask a follow-up
 
@@ -42,7 +42,7 @@ Use one project folder per review. See [what to prepare and how to read the answ
 
 These requests are not part of the short review in v5.5.5, and I did not measure them on the device with this version. Ask for the specific task you want to try.
 
-- **Trace an export.** If you kept the edit snapshot and export record, ask which part of that export overlaps the footage in the edit. The review uses the range and start of that exact export to place the footage in the delivered file.
+- **Trace an export.** If you kept an edit snapshot and export record, ask which part of that export overlaps the footage in the edit. The device runs measured the edit range only.
 - **Compare a People album.** If the notice permits the lookup, name the album you already keep for that person. Check any extra clip yourself before using it as evidence.
 - **Preview a report or tags.** Ask to see the report text and destination before approving a write. Tagging is a separate request after a report has been saved and checked.
 
