@@ -8,28 +8,31 @@
 2. Start a new chat. Attach the `plain-studio` folder and `plain-studio/consents/blair-release-and-withdrawal.md`, then ask: **"Who needs review after Blair Rowan withdrew consent?"**
 3. Compare the reply with the [expected answer](docs/expected-answer.md). It should name `studio-interview.mp4`, sent to Cedar Lantern on 2026-10-30, with Blair's footage at **4–8 s in the edit**, and list `studio-intro.mp4`, sent to Harbor Paper on 2026-10-28, with no edit record linked to it. The sample has no export record, so the reply also says that the position inside the delivered file is not confirmed.
 
-What I measured: v5.5.5 installed from Skill Hub, the NAS's own model (Qwen 3.5 35B), December 4. Two runs took 6 min 47 s and about 7 minutes, and both gave the correct edit range. A local model words its reply differently each time, so compare the rows and numbers, not the sentences.
+On December 4, I ran the installed v5.5.5 Skill twice with the NAS's own model, Qwen 3.5 35B. One run took 6 min 47 s and the other took about 7 minutes. Both found the right edit range. The local model can phrase the answer differently each time, so I'd compare the rows and numbers. That's two runs on this small sample.
 
-The Skill only drafts text for you to review. Nothing is sent, deleted or re-rendered.
+The Skill drafts text for you to review. It doesn't send, delete, or re-render anything.
 
-[Download plain-studio.zip](<release link>) · SHA-256 `ab226a17bd30ab4367ed41727ae8a3c83ba60f61af431b217acca13431c20342` · every person and client in it is fictional.
+[Download plain-studio.zip](<release link>) · SHA-256 `ab226a17bd30ab4367ed41727ae8a3c83ba60f61af431b217acca13431c20342` · all people and clients in the sample are fictional.
 
 ## Known limits in v5.5.5, and what comes next
 
-- **One edit format measured.** The device runs used a Premiere-style XML edit record. EDL and FCPXML records, where the timeline origin is written differently, were not measured on the device.
-- **No export record, no playback position.** The Skill places the footage in the edit. It links a delivered file to that edit by name when no export record exists, and says so in the "Not confirmed" line. Reading export records to tie each delivered file to its exact range is the next step.
-- **Saving the table.** The NAS asked for approval before writing, as it should. I tried saving twice, in a chat where the instructions were pasted in rather than run from the installed Skill; both writes then failed with "A folder with the same name exists". Saving from the installed v5.5.5 was not tried, so a saved report and its read-back are not shown.
-- **Frame rate wording.** One edit record gives the rate as `timebase`. The device model sometimes passed that field along without treating it as frames per second; the next version names it explicitly.
-- **Larger projects.** In simulation on a PC, not on the device, projects with several edit-record formats, or with delivered files named differently from their edits, often came back with the edit-range column empty or wrong. The device numbers above are for the small plain-studio sample only. Next: link deliveries through export records, and handle timeline origins that do not start at zero.
-- **Run-to-run variance.** A local model does not answer the same way twice. Two of two installed runs were correct on this sample; that is a small number, and I state it as such.
+The NAS runs used a Premiere-style XML edit record. I didn't test EDL or FCPXML on the device. Those formats record the start of the timeline differently.
 
-### Remove it
+Without an export record, the Skill matches a delivery to an edit by file name and puts the uncertainty in the "Not confirmed" line. On a PC, I simulated larger projects with mixed edit formats or delivery names that differed from the edit names. The edit-range column often came back blank or wrong. Next I'll use export records to match deliveries to their exact ranges and handle timelines that start somewhere other than zero.
 
-Ask Uliya: "Please uninstall the skill 49518753/consent-recall-map." It replies that the Skill has been uninstalled; I did this on the test NAS on December 4 and reinstalled the same version afterwards. The Skill is Markdown only: it installs no service and no script. The sample is an ordinary folder: delete `plain-studio` from your Personal Folder when you are done. If you ever approve a save, the report is one file at the path shown in the approval prompt, and deleting that file removes it.
+One edit record calls the frame rate `timebase`. The NAS model sometimes repeated that field without reading it as frames per second. The next version spells out what the field means.
 
-### Ask again
+I also tried saving twice in a chat where I'd pasted the instructions. The NAS asked for approval before each write, as expected. Both attempts ended with "A folder with the same name exists." I haven't tried saving from the installed v5.5.5 Skill, so there's no saved report or read-back to show.
 
-You can ask a follow-up in the same chat, for example "Which source clip did that edit use, and from where to where?" Follow-up questions were not timed on the device.
+### Remove the Skill and sample
+
+Ask Uliya, "Please uninstall the skill 49518753/consent-recall-map." It replies that the Skill has been uninstalled. I did this on the test NAS on December 4 and then reinstalled the same version.
+
+The Skill is Markdown and installs no service or script. To remove the sample, delete `plain-studio` from your Personal Folder. If you approved a save, the report is a single file at the path shown in the approval prompt. Delete that file to remove the report.
+
+### Ask a follow-up
+
+In the same chat, you can ask something like "Which source clip did that edit use, and from where to where?" I didn't time follow-ups on the NAS.
 
 ## Run it on your own project
 
