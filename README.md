@@ -8,7 +8,7 @@
 2. Start a new chat. Attach the `plain-studio` folder and `plain-studio/consents/blair-release-and-withdrawal.md`, then ask: **"Who needs review after Blair Rowan withdrew consent?"**
 3. Compare the reply with the [expected answer](docs/expected-answer.md). It should name `studio-interview.mp4`, sent to Cedar Lantern on 2026-10-30, with Blair's footage at **4–8 s in the edit**, and list `studio-intro.mp4`, sent to Harbor Paper on 2026-10-28, with no edit record linked to it. The sample has no export record, so the reply also says that the position inside the delivered file is not confirmed.
 
-What we measured: v5.5.5 installed from Skill Hub, the NAS's own model (Qwen 3.5 35B), December 4. Two runs took 6 min 47 s and about 7 minutes, and both gave the correct edit range. A local model words its reply differently each time, so compare the rows and numbers, not the sentences.
+What I measured: v5.5.5 installed from Skill Hub, the NAS's own model (Qwen 3.5 35B), December 4. Two runs took 6 min 47 s and about 7 minutes, and both gave the correct edit range. A local model words its reply differently each time, so compare the rows and numbers, not the sentences.
 
 The Skill only drafts text for you to review. Nothing is sent, deleted or re-rendered.
 
@@ -21,11 +21,11 @@ The Skill only drafts text for you to review. Nothing is sent, deleted or re-ren
 - **Saving the table.** The NAS asked for approval before writing, as it should. I tried saving twice, in a chat where the instructions were pasted in rather than run from the installed Skill; both writes then failed with "A folder with the same name exists". Saving from the installed v5.5.5 was not tried, so a saved report and its read-back are not shown.
 - **Frame rate wording.** One edit record gives the rate as `timebase`. The device model sometimes passed that field along without treating it as frames per second; the next version names it explicitly.
 - **Larger projects.** In simulation on a PC, not on the device, projects with several edit-record formats, or with delivered files named differently from their edits, often came back with the edit-range column empty or wrong. The device numbers above are for the small plain-studio sample only. Next: link deliveries through export records, and handle timeline origins that do not start at zero.
-- **Run-to-run variance.** A local model does not answer the same way twice. Two of two installed runs were correct on this sample; that is a small number, and we state it as such.
+- **Run-to-run variance.** A local model does not answer the same way twice. Two of two installed runs were correct on this sample; that is a small number, and I state it as such.
 
 ### Remove it
 
-Ask Uliya: "Please uninstall the skill 49518753/consent-recall-map." It replies that the Skill has been uninstalled; we did this on the test NAS on December 4 and reinstalled the same version afterwards. The Skill is Markdown only: it installs no service and no script. The sample is an ordinary folder: delete `plain-studio` from your Personal Folder when you are done. If you ever approve a save, the report is one file at the path shown in the approval prompt, and deleting that file removes it.
+Ask Uliya: "Please uninstall the skill 49518753/consent-recall-map." It replies that the Skill has been uninstalled; I did this on the test NAS on December 4 and reinstalled the same version afterwards. The Skill is Markdown only: it installs no service and no script. The sample is an ordinary folder: delete `plain-studio` from your Personal Folder when you are done. If you ever approve a save, the report is one file at the path shown in the approval prompt, and deleting that file removes it.
 
 ### Ask again
 
@@ -37,7 +37,7 @@ Use one project folder per review. See [what to prepare and how to read the answ
 
 ## Optional
 
-These requests are not part of the short review in v5.5.5. Ask for the specific task you want to try.
+These requests are not part of the short review in v5.5.5, and I did not measure them on the device with this version. Ask for the specific task you want to try.
 
 - **Trace an export.** If you kept the edit snapshot and export record, ask which part of that export overlaps the footage in the edit. The review uses the range and start of that exact export to place the footage in the delivered file.
 - **Compare a People album.** If the notice permits the lookup, name the album you already keep for that person. Check any extra clip yourself before using it as evidence.
