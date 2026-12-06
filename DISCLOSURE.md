@@ -4,7 +4,7 @@ The walkthrough uses fictional people, companies, releases, withdrawals, edits a
 
 AI assistance: I used Claude, Codex and Gemini to draft and review the English text, the Skill instructions and the test scripts. The idea, the workflow, the test design and every decision are mine.
 
-The tool list in `references/disclosure.md` inside the earlier build's [v5.4.6 Skill ZIP](evidence/v5.4.6/consent-recall-map.zip) names Google Flow (Nano Banana 2 and Veo Lite), FFmpeg and Kokoro-82M (Apache-2.0). Kokoro-82M was used for separate demo narration. The file-level production records below give the model where it was recorded.
+The tool list in `references/disclosure.md` inside the earlier build's [v5.4.6 Skill ZIP](evidence/v5.4.6/consent-recall-map.zip) names Google Flow (Nano Banana 2 and Veo Lite), FFmpeg and Kokoro-82M (Apache-2.0). Kokoro-82M was used only for draft narration; the narration in the demo video is my own voice. The file-level production records below give the model where it was recorded.
 
 | Material | How it was made |
 | --- | --- |
