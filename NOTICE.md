@@ -1,6 +1,6 @@
 # Sample sources and licenses
 
-The Consent Recall Map contributors license the fictional sample data under [Creative Commons Attribution 4.0 International](LICENSE). The portraits, footage and voices portray fictional people. Paths inside `sources/`, `photos/` and `finals/` below refer to the [full sample project](consent-recall-map-sample-data/).
+I license the fictional sample data under [Creative Commons Attribution 4.0 International](LICENSE). The portraits, footage and voices portray fictional people. Paths inside `sources/`, `photos/` and `finals/` below refer to the [full sample project](consent-recall-map-sample-data/).
 
 | Files | Source and production | License |
 | --- | --- | --- |
