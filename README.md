@@ -2,6 +2,8 @@
 
 ## One withdrawal. Two deliveries. Which file should the editor open first?
 
+> Runs below used Skill v5.5.5 on Dec 4. Skill v5.5.10, submitted Dec 17 for UGREEN finals, shares plain-studio; test results are on [Devpost](https://devpost.com/software/consent-recall-map).
+
 ### Try it in 3 steps
 
 1. Install **Consent Recall Map** from UGREEN Skill Hub in Uliya's Smart Task Agent. Download the fictional **plain-studio** sample (18 MB, link below) and unpack it into your Personal Folder on the NAS.
